@@ -1,36 +1,23 @@
 package pk.edu.comsats.csc418;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+public class Calculator {
 
-import org.junit.jupiter.api.Test;
-
-class CalculatorTest {
-
-    private final Calculator calc = new Calculator();
-
-    @Test
-    void addsTwoNumbers() {
-        assertEquals(5, calc.add(2, 3));
+    public int add(int a, int b) {
+        return a + b;
     }
 
-    @Test
-    void subtractsTwoNumbers() {
-        assertEquals(4, calc.subtract(9, 5));
+    public int subtract(int a, int b) {
+        return a - b;
     }
 
-    @Test
-    void multipliesTwoNumbers() {
-        assertEquals(12, calc.multiply(3, 4));
+    public int multiply(int a, int b) {
+        return a * b;
     }
 
-    @Test
-    void dividesTwoNumbers() {
-        assertEquals(3, calc.divide(10, 3));
-    }
-
-    @Test
-    void divideByZeroThrows() {
-        assertThrows(IllegalArgumentException.class, () -> calc.divide(1, 0));
+    public int divide(int a, int b) {
+        if (b == 0) {
+            throw new IllegalArgumentException("Cannot divide by zero");
+        }
+        return a / b;
     }
 }
