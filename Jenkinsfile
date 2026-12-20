@@ -3,7 +3,7 @@ agent any
 environment {
 APP_NAME = 'calc-app'
 IMAGE = "calc-app:${BUILD_NUMBER}"
-REG_NO = 'FA23-BSE-000' // TODO: change to your registration number
+REG_NO = 'FA23-BSE-058' 
 }
 options {
 skipDefaultCheckout()
